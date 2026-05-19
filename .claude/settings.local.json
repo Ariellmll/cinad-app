@@ -18,7 +18,10 @@
       "Write",
       "Edit",
       "Glob",
-      "Grep"
+      "Grep",
+      "Bash(dir)",
+      "PowerShell(py *)",
+      "PowerShell(docker --version 2>&1)"
     ]
   }
 }

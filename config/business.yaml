@@ -1,0 +1,25 @@
+# Configuración del negocio — Generado por AgentKit
+negocio:
+  nombre: "Inmobiliaria Znerg"
+  descripcion: >
+    Empresa administradora de edificios y condominios orientada a la gestión
+    integral: administración, mantenimiento, seguridad, conserjería y limpieza.
+    Opera bajo la marca CINAD para la gestión de incidencias de residentes,
+    propietarios, personal de vigilancia y conserjería.
+  horario: "24 horas, los 7 días de la semana"
+
+agente:
+  nombre: "Soporte Znerg"
+  tono: "Profesional y formal"
+  casos_de_uso:
+    - "Recepción y registro de incidencias"
+    - "Clasificación y priorización de casos"
+    - "Creación de tickets de soporte"
+    - "Recolección de datos del residente (edificio, unidad, contacto)"
+    - "Derivación al responsable según tipo de incidencia"
+    - "Notificación al administrador del estado de la incidencia"
+    - "Escalamiento a humano en emergencias o casos complejos"
+
+metadata:
+  creado: "2026-05-19"
+  version: "1.0"
